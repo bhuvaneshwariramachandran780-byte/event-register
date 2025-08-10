@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Event Registration</title>
+</head>
+<body bgcolor="blue" style="color: aliceblue;">
+<center>
+
+
+    <h1>College Annual Event Registration</h1>
+    <p>Fill in your details to participate in our annual events.</p>
+<hr>
+    <h2>Available Events</h2>
+    <ul>
+        <li>Tech Talk: Latest Innovations in AI</li>
+        <li>Coding Challenge</li>
+        <li>Sports Day</li>
+        <li>Cultural Night</li>
+    </ul>
+<hr>
+    <h2>Registration Form</h2>
+    <form>
+        <label>Full Name:</label><br>
+        <input type="text" name="fullname" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label>Contact Number:</label><br>
+        <input type="tel" name="phone"><br><br>
+
+        <label>Select Event:</label><br>
+        <select name="event">
+            <option value="Tech Talk">Tech Talk</option>
+            <option value="Coding Challenge">Coding Challenge</option>
+            <option value="Sports Day">Sports Day</option>
+            <option value="Cultural Night">Cultural Night</option>
+        </select><br><br>
+
+        <label>Year of Study:</label><br>
+        <input type="radio" name="year" value="First Year"> First Year<br>
+        <input type="radio" name="year" value="Second Year"> Second Year<br>
+        <input type="radio" name="year" value="Third Year"> Third Year<br>
+        <input type="radio" name="year" value="Final Year"> Final Year<br><br>
+
+        <label>Comments:</label><br>
+        <textarea name="comments" rows="4" cols="30"></textarea><br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+    </form>
+</center>
+</body>
+</html>
